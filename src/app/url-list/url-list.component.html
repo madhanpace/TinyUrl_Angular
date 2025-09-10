@@ -1,0 +1,19 @@
+<div class="url-list-container">
+  <h2>Public URLs</h2>
+  
+  <div class="search-section">
+    <input [(ngModel)]="searchText" placeholder="Search short URL">
+    <button (click)="search()">Search</button>
+  </div>
+
+  <ul class="url-list">
+    <li *ngFor="let url of urls">
+      <span class="url-info">{{ url.shortUrl }} ({{ url.clicks }} clicks)</span>
+      <div class="actions">
+        <button (click)="copyUrl(url.shortUrl)">Copy</button>
+        <button (click)="deleteUrl(url.id)">Delete</button>
+      </div>
+    </li>
+  </ul>
+</div>
+

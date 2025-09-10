@@ -1,0 +1,9 @@
+<form (ngSubmit)="createShortUrl()">
+  <input [(ngModel)]="longUrl" name="longUrl" placeholder="Enter URL" required>
+  <label>
+    <input type="checkbox" [(ngModel)]="isPrivate" name="isPrivate"> Private
+  </label>
+  <button type="submit">Shorten</button>
+</form>
+<p *ngIf="shortUrl">Short URL: {{ shortUrl }}</p>
+

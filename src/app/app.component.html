@@ -1,0 +1,14 @@
+<div class="app-container">
+  <nav class="navbar">
+    <a routerLink="/" routerLinkActive="active" [routerLinkActiveOptions]="{ exact: true }">
+      Create URL
+    </a>
+    <a routerLink="/urls" routerLinkActive="active">
+      View URLs
+    </a>
+  </nav>
+
+  <main class="content">
+    <router-outlet></router-outlet>
+  </main>
+</div>
